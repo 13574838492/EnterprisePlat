@@ -1,0 +1,8 @@
+{
+  "name": "China Mobile Government & Enterprise Ops Platform",
+  "description": "A comprehensive operational dashboard for managing enterprise customers, orders, and business performance metrics with advanced data visualization.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
